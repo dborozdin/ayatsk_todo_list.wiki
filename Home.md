@@ -2,6 +2,6 @@ ayatsk_todo_list - проект-демонстратор использован�
 Используя приложение как базовый шаблон, можно получить доступ к базе данных интегрированной логистической поддержки, разработанной с использованием 
 ([одного из продуктов компании](https://cals.ru/products)) для расширения базового функционала.
 Приложение позволяет установить соединение с базой данных 
-![Соединение с БД](https://github.com/dborozdin/ayatsk_todo_list/connect_db.png) 
+![Соединение с БД](https://github.com/dborozdin/ayatsk_todo_list/blob/main/connect_db.png) 
 После успешного соединения с БД можно добавлять новые дела в todo и отмечать их выполнение
-![Список дел в todo](https://github.com/dborozdin/ayatsk_todo_list/to_do_list.png)
+![Список дел в todo](https://github.com/dborozdin/ayatsk_todo_list/blob/main/to_do_list.png)
