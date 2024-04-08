@@ -2,7 +2,7 @@
 Используя приложение как базовый шаблон, можно получить доступ к базе данных интегрированной логистической поддержки, разработанной с использованием 
 ([одного из продуктов компании](https://cals.ru/products)) для расширения базового функционала.</p>
 <p>Приложение позволяет установить соединение с базой данных</p>
-<div>![Соединение с БД](https://github.com/dborozdin/ayatsk_todo_list/blob/main/connect_db.png).</div> 
+![Соединение с БД](https://github.com/dborozdin/ayatsk_todo_list/blob/main/connect_db.png).
 <p>Перед установкой соединения нужно убедиться, что сервер приложений AYATSK запущен и доступен по указанному порту.</p>
 <p>После успешного соединения с БД можно добавлять новые дела в todo и отмечать их выполнение</p>
-<div>![Список дел в todo](https://github.com/dborozdin/ayatsk_todo_list/blob/main/to_do_list.png)</div>
+![Список дел в todo](https://github.com/dborozdin/ayatsk_todo_list/blob/main/to_do_list.png)
